@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Riverbend Yoga Studio - Events &amp; Request a Spot</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Main Navigation">
+        <div>
+          <img src="Yoga_c/yoga-logo_c.png" alt="Riverbend Yoga Studio Logo" width="80" />
+          <span>Riverbend Yoga Studio</span>
+        </div>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html" aria-current="page">Events</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h1>Monthly Workshops &amp; Community Events</h1>
+        <p>
+          Our weekend workshops give you a chance to recharge, rest, and be a participant in our community.
+        </p>
+
+        <figure>
+          <img src="Yoga_c/yoga-workshop_c.png" alt="A group of members participating in one of our workshops." width="700" />
+          <figcaption>
+            Members practicing guided breathing during our monthly Sunday Restorative Workshop.
+          </figcaption>
+        </figure>
+
+        <h2>Upcoming Workshops</h2>
+        <ul>
+          <li>
+            <strong>Beginner Yoga: Beginner Workshop</strong> — First Saturday of every month, 1:00 PM to 2:30 PM.<br />
+            A class that introduces the foundations of yoga in a relaxed setting, everyone is welcome.
+          </li>
+          <li>
+            <strong>Shoulder &amp; Lower-Back Relief for Office professionals </strong> — Second Saturday of every month, 1:00 PM to 2:30 PM.<br />
+            Stretches and posture focused, created for individuals who spend long hours of the day in-office or at a desk.
+          </li>
+          <li>
+            <strong>Sunday Restore and Rewind &amp; Guided Breathing</strong> — Last Sunday of every month, 4:00 PM to 5:30 PM.<br />
+            Provides an enviornment to practice our 3 R's : Recharge, Rest, and Rewind. 
+          </li>
+        </ul>
+      </section>
+
+      <section id="request-form">
+        <h2>Request a Spot or Ask a Question</h2>
+        <p>
+          Interested in a class, private session, or workshop? Reach out to us here and a team member will get back to you shortly.
+        </p>
+
+        <p id="formSuccessBanner" class="success-msg" aria-live="polite"></p>
+
+        <form id="spotRequestForm" action="#" method="post" novalidate>
+          <p>
+            <label for="student-name">Name:</label><br />
+            <input type="text" id="student-name" name="name" />
+            <span id="nameError" class="error-msg" aria-live="polite"></span>
+          </p>
+
+          <p>
+            <label for="student-email">Email:</label><br />
+            <input type="email" id="student-email" name="email" />
+            <span id="emailError" class="error-msg" aria-live="polite"></span>
+          </p>
+
+          <p>
+            <label for="experience-level">Experience Level:</label><br />
+            <select id="experience-level" name="experience_level">
+              <option value="">-- Select your experience level --</option>
+              <option value="new">New to yoga </option>
+              <option value="beginner">Beginner </option>
+              <option value="returning">Returning after a break</option>
+              <option value="experienced">Experienced</option>
+            </select>
+          </p>
+
+          <fieldset>
+            <legend>Preferred Contact Method:</legend>
+            <p>
+              <input type="radio" id="contact-email" name="contact_method" value="email" checked />
+              <label for="contact-email">Email</label>
+            </p>
+            <p>
+              <input type="radio" id="contact-phone" name="contact_method" value="phone" />
+              <label for="contact-phone">Phone Call</label>
+            </p>
+            <p>
+              <input type="radio" id="contact-text" name="contact_method" value="text" />
+              <label for="contact-text">Text Message</label>
+            </p>
+          </fieldset>
+
+          <p>
+            <label for="student-message">Message:</label><br />
+            <textarea id="student-message" name="message" rows="5" cols="45" placeholder="Share any questions or concerns with us!"></textarea>
+          </p>
+
+          <p>
+            <button type="submit">Request a Spot</button>
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <h3>Studio Hours &amp; Location</h3>
+        <p>
+          Riverbend Yoga Studio<br />
+          25 Bikini Bottom Lane<br />
+          Monday–Friday: 8:30 a.m. to 7:30 p.m.<br />
+          Saturday: 9:00 a.m. to 3:00 p.m.<br />
+          Sunday: Workshop Hours
+        </p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Events &amp; Request Info</a></li>
+        </ul>
+      </div>
+      <p>&copy; 2026 Riverbend Yoga Studio. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

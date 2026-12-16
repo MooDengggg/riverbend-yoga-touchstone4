@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Riverbend Yoga Studio - Services &amp; Pricing</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Main Navigation">
+        <div>
+          <img src="Yoga_c/yoga-logo_c.png" alt="Riverbend Yoga Studio Logo" width="80" />
+          <span>Riverbend Yoga Studio</span>
+        </div>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html" aria-current="page">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Events</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h1>Classes &amp; Services</h1>
+        <p>
+          Our classes are for beginners, busy professionals, and older adults. Every session includes support, verbal guidance, and equipment needed.
+        </p>
+      </section>
+
+      <section>
+        <h2>Group Class Types</h2>
+
+        <p>
+          <label for="categoryFilter">Filter Classes by Focus:</label><br />
+          <select id="categoryFilter">
+            <option value="All">All Group Classes</option>
+            <option value="Gentle & Mobility">Gentle &amp; Mobility</option>
+            <option value="Strength & Flow">Strength &amp; Flow</option>
+            <option value="Stress & Restorative">Stress &amp; Restorative</option>
+          </select>
+        </p>
+
+        <div id="interactiveClassGrid"></div>
+
+        <div class="saved-plan-box">
+          <p id="planStatusMessage" class="status-note" aria-live="polite">No favorite class saved yet.</p>
+          <button type="button" id="clearPlanBtn" class="secondary-btn">Clear Saved Favorite</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>One-on-One Private Sessions</h2>
+        <p>
+          Our 60 minute private sessions offer dedicated one-on-one support at your own pace.
+        </p>
+        <p><a href="events.html#request-form">Request Information on Private Sessions</a></p>
+      </section>
+
+      <section>
+        <h2>Pricing Overview</h2>
+        <p>
+          We keep our pricing simple and <strong>no online checkout required</strong>. Request information or reserve your first class online.
+        </p>
+        <table>
+          <caption>Studio Pass &amp; Session Rates</caption>
+          <thead>
+            <tr>
+              <th scope="col">Option</th>
+              <th scope="col">Price</th>
+              <th scope="col">What Is Included</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>New Student Intro Pass</td>
+              <td>$35</td>
+              <td>3 weeks of unlimited group classes for first time students</td>
+            </tr>
+            <tr>
+              <td>Single Class</td>
+              <td>$18</td>
+              <td>One 60 minute group class</td>
+            </tr>
+            <tr>
+              <td>5 Class Package</td>
+              <td>$80</td>
+              <td>Five group classes, join us when you are ready!</td>
+            </tr>
+            <tr>
+              <td>Private 1-on-1 Session</td>
+              <td>$75</td>
+              <td>One 60-minute customized session with a certified instructor</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <h3>Studio Hours &amp; Location</h3>
+        <p>
+          Riverbend Yoga Studio<br />
+          25 Bikini Bottom Lane<br />
+          Monday–Friday: 8:30 a.m. to 7:30 p.m.<br />
+          Saturday: 9:00 a.m. to 3:00 p.m.<br />
+          Sunday: Workshop Hours
+        </p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Events &amp; Request Info</a></li>
+        </ul>
+      </div>
+      <p>&copy; 2026 Riverbend Yoga Studio. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
